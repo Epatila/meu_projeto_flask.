@@ -1,2 +1,12 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Ignorar ambiente virtual
+venv/
+
+#Ignorar arquivos temporários do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+#Ignorar arquivos de configuração 1
+*.env
+
